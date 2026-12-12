@@ -11,7 +11,6 @@ I built it in stages as a course project for IT 214 (Database Fundamentals). Eac
 |---|---|
 | `soccer_league.sql` | Creates the database and tables, loads sample data, and runs the reporting queries |
 | `soccer_league.mwb` | MySQL Workbench model with the ERD |
-| `erd.png` | Picture of the ERD |
 
 ## Tables
 
