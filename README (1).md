@@ -4,7 +4,6 @@ A relational database for a youth soccer league, designed in **MySQL Workbench**
 
 I built it in stages as a course project for IT 214 (Database Fundamentals). Each stage extended the model and added new requirements.
 
-![ERD](erd.png)
 
 ## Files
 
